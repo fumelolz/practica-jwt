@@ -1,0 +1,17 @@
+{
+  "name": "practica-jwt",
+  "version": "1.0.0",
+  "description": "Práctica sobre JSON Web Tokens - Análisis, generación, verificación y seguridad",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test-jwt": "node test-jwt.js"
+  },
+  "keywords": ["jwt", "jsonwebtoken", "authentication", "express"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
